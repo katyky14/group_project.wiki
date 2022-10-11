@@ -1,1 +1,1 @@
-![DB Schema](https://files.slack.com/files-pri/T03GU501J-F0463FFBCSW/esty-clone-db.png)# TBD
+![DB Schema](https://files.slack.com/files-pri/T03GU501J-F0463FFBCSW/esty-clone-db.png)
