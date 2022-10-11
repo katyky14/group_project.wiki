@@ -2,5 +2,5 @@
 
 ## User
 
-### Get current user 
+### Get current user and log in
  * URL: /api/session
