@@ -24,7 +24,28 @@ store = {
         },
     },
     reviews: {
-    }
+        // When on a single product, use the product slice.
+        product: {
+            [reviewId]: {
+                ...reviewData,
+                User: {
+                    ...userData
+                },
+                reviewImages: [imagesData]
+        },
+        // When on the user's reviews, use the user slice.
+        user: {
+            [reviewId]: {
+                ...reviewData,
+                User: {
+                    ...userData
+                },
+                product: {
+                    ...productData
+                },
+                reviewImages: [imagesData]
+        }
+    },
     shoppingCart: {
     }
 }
