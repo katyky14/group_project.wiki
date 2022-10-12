@@ -31,10 +31,12 @@
 * Response Body: { "201", name, price, description, image, quantity }
 
 #### Edit a product listing
+##### Request
 * URL: /api/products/:id
 * Methods: PUT
-* Request Body: { name, price, description, image, quantity }
-* Response Body: { "201", name, price, description, image, quantity }
+* Body: { name, price, description, image, quantity }
+##### Response
+* Body: { "201", name, price, description, image, quantity }
 
 #### Delete a product
 * URL: /api/products/:id
