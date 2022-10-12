@@ -1,33 +1,49 @@
 ## Product Listings
 #### Create
 * As a user I would like to be able to list a product I made by hand for sale on the site.
+    * When I am on `/new-product`:
+        * I can click 'Create Listing' to create a new listing of a product I'm selling.
 
 #### Read
-* As a user I would like to be able to see potential products that I am interested in buying.  
+* As a user I would like to be able to see potential products that I am interested in buying.
+    * When I am on a `/products/:productId` or `/products` page:
+        * I should be able to see an image of the product and be given it's details.
 
 #### Update
 * As a user I would like to be able to make changes to my prior item listings. 
+    * When I am on a `/products/:productId` page:
+        * I should be able to edit details and sales pitch of a product I'm selling.
+        * I should be able to edit the quantity in stock, or post 'out of stock'.
+        * I should be able to change or add new images of a product I'm selling.
 
 #### Delete
-* As a user I would like to be able to remove prior item listings that I no longer make. 
+* As a user I would like to be able to remove prior item listings that I no longer make.
+    * When I am on a `/products/:productId` page:
+        * I can click "Remove listing" to permanently delete the listing of a product I'm no longer selling.
 
 ## Shopping Cart
 #### Create
 * As a user I want to add multiple items I want to buy into one transaction.
+    * When I am on a `/products/:productId` page:
+        * I want to be able to add a product I'm interested in to my shopping cart.
 
 #### Read
 * As a user I want to have a list of items I want to buy.
     * When I'm on any page:
-        * I want to be able to check what products I've added to my shopping cart.
+        * I want to be able to see what products I've added to my shopping cart.
 
 #### Update
-* As a user I want to be able to modify the quantity of items in my list of items that I want to buy. 
+* As a user I want to be able to modify the quantity of items in my list of items that I want to buy.
+    * When I'm on any page:
+        * I can click on an up or down arrow to change the quantity of the products in my shopping cart.
 
 #### Delete
-* As a user I want to be able to remove items from my list of items I want to buy. 
+* As a user I want to be able to remove items from my list of items I want to buy.
+    * When I'm on any page:
+        * I can click on an X to remove the product in my shopping cart.
 
 ## Comments/Reviews
-### Create
+#### Create
 * As a user I want to be able to give my opinion/review on products.
     * When I am on a `/products/:productId` page:
         * I should be able to write and submit a review of that product.
