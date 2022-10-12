@@ -47,6 +47,12 @@ store = {
         }
     },
     shoppingCart: {
+        productBasket: {
+            [productId]: {
+                ...productData,
+                quantity
+            },
+        }
     }
 }
 ```
