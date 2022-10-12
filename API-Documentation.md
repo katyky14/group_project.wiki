@@ -236,6 +236,7 @@
   product_id, 
   quantity
 }
+```
 
 #### Delete item in cart
 ##### Request
@@ -247,9 +248,160 @@
 * Header: 
   * Content-Type: application/json
 * Status Code: 200
-* Body;
+* Body:
 ```
 {
   "message": "Successfully deleted",
   "statusCode": 200
 }
+```
+
+## Comments/Reviews
+#### Get comments for users
+##### Request
+* Require Authentication: True
+* URL /api/reviews/user
+* Methods: Get
+* Body: None
+##### Successful Response
+* Header: 
+  * Content-Type: application/json
+* Status Code: 200
+* Body:
+```
+{
+  Reviews: [
+    {
+       product_id,
+       comment,
+       rating,
+       createdAt,
+       updatedAt
+    }
+  ]
+}
+```
+
+#### Get comments for product
+##### Request
+* Require Authentication: False
+* URL /api/products/:product_id/reviews
+* Methods: Get
+* Body: None
+##### Successful Response
+* Header: 
+  * Content-Type: application/json
+* Status Code: 200
+* Body:
+```
+{
+  Reviews: [
+    {
+       user_id,
+       comment,
+       rating,
+       createdAt,
+       updatedAt
+    }
+  ]
+}
+```
+#### Add comment for product
+##### Request
+* Require Authentication: True
+* URL /api/reviews
+* Methods: POST
+* Body: 
+```
+{
+  product_id,
+  user_id,
+  comment,
+  rating
+}
+```
+##### Successful Response
+* Header: 
+  * Content-Type: application/json
+* Status Code: 201
+* Body:
+```
+{
+  product_id,
+  user_id,
+  comment,
+  rating
+}
+```
+
+#### Edit comment for product
+##### Request
+* Require Authentication: True
+* URL /api/reviews/:review_id
+* Methods: PUT
+* Body: 
+```
+{
+  product_id,
+  user_id,
+  comment,
+  rating
+}
+```
+##### Successful Response
+* Header: 
+  * Content-Type: application/json
+* Status Code: 201
+* Body:
+```
+{
+  product_id,
+  user_id,
+  comment,
+  rating
+}
+```
+
+
+#### Delete a comment 
+##### Request
+* Require Authentication: True
+* URL /api/reviews/:review_id
+* Methods: DELETE
+* Body: None
+##### Successful Response
+* Header: 
+  * Content-Type: application/json
+* Status Code: 200
+* Body:
+```
+{
+  "message": "Successfully deleted",
+  "statusCode": 200
+}
+```
+
+#### Add Query filters to GET ALL PRODUCTS 
+##### Request
+* URL: /api/products
+* Query Parameters: 
+  * name in search bar
+* Methods: GET
+* Body: 
+##### Successful Response
+* Header: 
+  * Content-Type: application/json
+* Status Code: 200
+* Body: 
+```
+{ 
+  "Products": [ 
+    {
+      name, 
+      price, 
+      description, 
+      images
+    }
+  ]
+}
+```
